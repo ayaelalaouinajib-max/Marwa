@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday</title>
+<style>
+body{
+  font-family: Arial;
+  background:#fff8f2;
+  text-align:center;
+  padding:40px;
+}
+.card{
+  background:white;
+  padding:20px;
+  margin:20px auto;
+  max-width:600px;
+  border-radius:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+button{
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  background:#e26d5c;
+  color:white;
+}
+.hidden{display:none;}
+img{width:100%; border-radius:10px;}
+</style>
+<script>
+function show(id){
+  document.getElementById(id).classList.toggle("hidden");
+}
+</script>
+</head>
+<body>
+
+<h1>Happy Birthday Marwa 🎉</h1>
+<p>This website exists only for you.</p>
+
+<div class="card">
+  <h2>Our Memory</h2>
+  <img src="photo.jpg">
+  <p>Write a cute memory here.</p>
+</div>
+
+<div class="card">
+  <h2>Open when you feel sad</h2>
+  <button onclick="show('msg')">Open</button>
+  <p id="msg" class="hidden">
+    You are stronger than you think. I am always here for you.
+  </p>
+</div>
+
+<div class="card">
+  <h2>Listen to my voice</h2>
+  <audio controls>
+    <source src="voice.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+<div class="card">
+  <h2>A letter for you</h2>
+  <p>Write your long emotional letter here.</p>
+</div>
+
+</body>
+</html>
